@@ -1,0 +1,6 @@
+{
+  "name": "FinTracker",
+  "description": "An intelligent personal finance and investment advisor app with expense tracking, goal management, Indian Rupee (₹) analytics, and Gemini AI financial advisory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
